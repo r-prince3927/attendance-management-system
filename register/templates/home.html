@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Attendance Portal</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background-color: #e8eef3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: white;
+    padding: 30px;
+    border-radius: 6px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+h1{
+    color: #2c3e50;
+}
+
+h3{
+    color: #34495e;
+}
+
+a{
+    text-decoration: none;
+    background-color: #3498db;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+a:hover{
+    background-color: #2980b9;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Attendance Management System</h1>
+
+<h3>Register</h3>
+
+<a href="/signup/?role=student">Register as Student</a>
+
+<br><br>
+
+<a href="/signup/?role=teacher">Register as Teacher</a>
+
+<br><br>
+
+<a href="/signup/?role=admin">Register as Admin</a>
+
+<br><br><br>
+
+<h3>Already have an account?</h3>
+
+<a href="/login/">Login</a>
+
+</div>
+
+</body>
+</html>

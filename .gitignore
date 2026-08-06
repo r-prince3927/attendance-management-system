@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environments
+venv/
+env/
+.venv/
+prince/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Static collected files
+staticfiles/
+
+# Media uploads
+media/
+
+# OS Files
+.DS_Store
+Thumbs.db

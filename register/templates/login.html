@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background-color: #e8eef3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background-color: white;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    width: 280px;
+}
+
+h2{
+    color: #2c3e50;
+    text-align: center;
+}
+
+input{
+    width: 95%;
+    padding: 6px;
+}
+
+button{
+    background-color: #27ae60;
+    color: white;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 4px;
+    width: 100%;
+}
+
+button:hover{
+    background-color: #219150;
+}
+
+a{
+    text-decoration: none;
+    background-color: #3498db;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.link{
+    text-align: center;
+    margin-top: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Login Page</h2>
+
+<form method="POST">
+{% csrf_token %}
+
+<label>Username</label>
+<br>
+<input type="text" name="username">
+
+<br><br>
+
+<label>Email</label>
+<br>
+<input type="email" name="email">
+
+<br><br>
+
+<label>Password</label>
+<br>
+<input type="password" name="password">
+
+<br><br>
+
+<button type="submit">Login</button>
+
+</form>
+
+<div class="link">
+<a href="/signup/">Go to Signup</a>
+</div>
+
+</div>
+
+</body>
+</html>
