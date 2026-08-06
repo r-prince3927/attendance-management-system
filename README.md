@@ -48,3 +48,9 @@ http://127.0.0.1:8000
 - Export to PDF/CSV
 - Better UI
 - Role-Based Access Control
+
+Github : 
+https://github.com/r-prince3927
+
+LinkedIn : 
+https://www.linkedin.com/in/prince-kumar-387092353/
